@@ -1,0 +1,10 @@
+body{font-family:Arial,sans-serif;margin:0;padding:20px;background:#f4f4f4;}
+h1{text-align:center;color:#333;}
+form{display:flex;gap:8px;margin:20px 0;}
+input{flex:1;padding:10px;border:1px solid #ccc;border-radius:8px;}
+button{padding:10px 15px;background:#4CAF50;color:#fff;border:0;border-radius:8px;}
+ul{list-style:none;padding:0;}
+li{background:#fff;margin:8px 0;padding:10px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+.completed{text-decoration:line-through;color:gray;}
+.icons{display:flex;gap:8px;}
+
